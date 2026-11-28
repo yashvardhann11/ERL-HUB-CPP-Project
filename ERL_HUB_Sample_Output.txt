@@ -1,0 +1,37 @@
+==============================================
+ POST-EARTHQUAKE EMERGENCY RELIEF LOGISTICS HUB
+                 ERL-HUB
+==============================================
+
+Depot: Central Relief Depot
+Cargo                 Quantity    Total Weight (kg)
+WaterBottles          1000        1000.00 kg
+MedicalKits           180         270.00 kg
+RationKits            600         1200.00 kg
+Incident Commander approved emergency restock of 25 units of Blankets.
+HIGH PRIORITY medical allocation approved: 10 units.
+Dynamic manifest created; copied manifest first item code: 9001
+Mission: Hospital evacuation | Priority: 10
+Mission: Search and rescue | Priority: 9
+Mission: Food distribution | Priority: 5
+Next dispatch priority: 10
+Aerial Transport HELI-01 route accepted. Estimated time: 0.80 hours.
+HELI-01 dispatched with 500.00 kg cargo.
+Ground Convoy TRUCK-07 route accepted. Estimated time: 2.40 hours.
+TRUCK-07 dispatched with 650.00 kg cargo.
+Dispatch warning: Route blocked: damaged corridor detected.
+Hybrid Rescue Unit HYBRID-03 route accepted. Estimated time: 1.60 hours.
+HYBRID-03 dispatched with 950.00 kg cargo.
+
+--- Saved Transit Records ---
+Vehicle: HELI-01 | Type: Aerial Transport | Cargo: 500.00 kg | Distance: 144.22 km
+Vehicle: TRUCK-07 | Type: Ground Convoy | Cargo: 650.00 kg | Distance: 144.22 km
+Vehicle: HYBRID-03 | Type: Hybrid Rescue Unit | Cargo: 950.00 kg | Distance: 144.22 km
+Total log bytes: 240
+
+Operational vehicles: 4
+Total dispatched tonnage: 2.100 metric tonnes
+Payload utilization example: 34.091%
+Fleet released safely. Active vehicles: 0
+
+ERL-HUB execution completed successfully.
